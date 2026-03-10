@@ -36,12 +36,18 @@
 
 }
 
-.id-detials span{
+/* .id-detials span{
     display: block;
     margin: 8px ;
     margin-left: 40px;
-}
+} */
 
+.id-detials{
+
+    display: flex;
+    flex-direction: column;
+    margin-left: 40px;
+}
 .align-right{
 
     /* margin-left: 10px; */
