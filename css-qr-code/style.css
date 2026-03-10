@@ -1,0 +1,40 @@
+.card{
+
+    border: 3px black solid;
+    width: 500px;
+    text-align: center;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 10px;
+    border-radius: 10px;
+    box-shadow: 10px 10px 5px rgb(209, 33, 151);
+
+
+
+
+}
+
+.card-image{
+
+    width: 100%;
+
+}
+
+.text-align{
+
+    text-align: center;
+}
+
+.card-bg{
+
+    background-color: rgb(68, 152, 152);
+}
+
+.text-color{
+
+    color: white;
+}
+body{
+
+    background-color: orchid;
+}

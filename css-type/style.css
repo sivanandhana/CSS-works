@@ -1,0 +1,16 @@
+body{
+    background-color: black;
+    color: yellow;
+}
+
+h1{
+    color: yellowgreen;
+    text-align: center;
+    text-decoration: underline;
+}
+
+h2{
+    color: red;
+    text-align: right;
+    text-decoration: overline;
+}

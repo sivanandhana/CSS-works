@@ -1,0 +1,26 @@
+.text-center{
+    text-align: center;
+}
+
+.text-Success{
+    color: green;
+}
+
+.text-underline{
+    text-decoration: underline;
+}
+.text-decoration-style{
+    text-decoration-color: red;
+}
+
+.text-left{
+
+    text-align: left;
+}
+.text-right{
+    text-align: right;
+}
+
+.text-pink{
+    color: pink;
+}

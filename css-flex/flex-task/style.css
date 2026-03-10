@@ -1,0 +1,68 @@
+.card{
+
+    width: 75%;
+    min-height: 500px;
+    /* border: 1px solid red; */
+    border-radius: 15px;
+    box-shadow: 0px 10px 20px gray;
+    display: flex;
+}
+
+.card-image{
+
+    width: 40%;
+    /* border: 2px solid blue; */
+    padding: 10px;
+}
+
+.food-detail{
+    width: 60%;
+    margin-bottom: 20px;
+}
+
+.card-image>img{
+    width: 85%;
+    margin-left: 5px;
+    padding: 30px;
+    border-radius: 50px;
+
+
+}
+
+.food-detail{
+    /* border: 2px solid green; */
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+}
+
+.btn-clr{
+
+    background-color: rgb(50, 232, 50);
+    border: 5px solid  rgb(50, 232, 50);
+    border-radius: 5px;
+}
+
+.nutritions-info>span{
+    background-color: #e3e6e4;
+    border-radius: 6px;
+    border: 3px solid #e3e6e4;
+}
+
+.align-right{
+
+    margin-left: 10px;
+}
+.meal-type-date>span{
+
+    background-color: #e3e6e4;
+    border-radius: 6px;
+    border: 3px solid #e3e6e4;
+}
+.fat>span{
+
+    background-color: #e3e6e4;
+    border-radius: 6px;
+    border: 3px solid #e3e6e4;
+}
